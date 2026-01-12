@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Levent Yüksel - Dijital CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #1a237e; /* Lacivert */
+            --secondary-color: #ffffff; /* Beyaz */
+            --bg-color: #f5f5f5;
+            --text-color: #333;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Header / Profil Alanı */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            font-size: 40px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            border: 4px solid rgba(255,255,255,0.3);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Kart Yapısı */
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.25rem;
+        }
+
+        h2 i {
+            margin-right: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Liste ve İçerik */
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hobi-tag {
+            display: inline-block;
+            background: #e8eaf6;
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        /* Mobil Uyumluluk */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            header h1 { font-size: 1.5rem; }
+            .card { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="avatar">LY</div>
+            <h1>LEVENT YÜKSEL</h1>
+            <p>Öğrenci / Yazılım Meraklısı</p>
+        </header>
+
+        <section class="card">
+            <h2><i class="fas fa-user"></i> Hakkımda</h2>
+            <p>DSFDSFDSF</p>
+        </section>
+
+        <section class="card">
+            <h2><i class="fas fa-graduation-cap"></i> Eğitim Bilgileri</h2>
+            <p><strong>KURTTEPE ŞEHİT ALİ ÖZTAŞ MTAL</strong></p>
+            <p>Mesleki ve Teknik Anadolu Lisesi</p>
+        </section>
+
+        <section class="card">
+            <h2><i class="fas fa-project-diagram"></i> Projeler ve Başarılar</h2>
+            <ul>
+                <li><i class="fas fa-check-circle" style="color: green; margin-right: 10px;"></i> TÜBİTAK Projesi</li>
+                <li><i class="fas fa-star" style="color: gold; margin-right: 10px;"></i> Okul Takımı Kaptanlığı</li>
+                <li><i class="fas fa-hands-helping" style="color: #5c6bc0; margin-right: 10px;"></i> Gönüllülük çalışmaları...</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2><i class="fas fa-heart"></i> Hobiler</h2>
+            <div>
+                <span class="hobi-tag">Basketbol</span>
+                <span class="hobi-tag">Satranç</span>
+                <span class="hobi-tag">Kodlama</span>
+            </div>
+        </section>
+
+        <section class="card" style="text-align: center;">
+            <h2><i class="fas fa-envelope"></i> İletişim</h2>
+            <p>Bana ulaşmak için aşağıdaki kanalları kullanabilirsiniz:</p>
+            <div style="margin-top: 15px;">
